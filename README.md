@@ -6,6 +6,9 @@
 
 > Không có backend. Không cần API key. Không upload chứng từ. Không tự động coi kết quả OCR là dữ liệu kế toán đã đúng.
 
+**Web demo:** https://nuiiie.github.io/hoadon2sheet/  
+**Mã nguồn:** https://github.com/Nuiiie/hoadon2sheet
+
 ![Dashboard](docs/screenshots/01-dashboard.png)
 
 ## Vì sao chọn bài toán này?
@@ -37,7 +40,7 @@ Xem phương pháp, nguồn và giới hạn của khảo sát tại [RESEARCH.m
 Yêu cầu: **Node.js 20+**, npm 10+.
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/Nuiiie/hoadon2sheet.git
 cd hoadon2sheet
 npm ci
 npm run dev
@@ -81,7 +84,8 @@ Bạn cũng có thể dùng tệp trong [`samples/`](samples/):
 | PDF pipeline | OCR ảnh hóa đơn |
 | ![PDF](docs/screenshots/03-pdf-pipeline.png) | ![OCR](docs/screenshots/05-ocr-review.png) |
 
-Giao diện mobile: [04-mobile.png](docs/screenshots/04-mobile.png).
+Giao diện mobile: [04-mobile.png](docs/screenshots/04-mobile.png).  
+Bản GitHub Pages đã kiểm thử: [06-github-pages.png](docs/screenshots/06-github-pages.png).
 
 ## Giới hạn có chủ đích
 
