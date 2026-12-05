@@ -1,0 +1,30 @@
+{
+  "name": "hoadon2sheet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first invoice PDF/image to Excel with validation and human review",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "vitest run",
+    "test:e2e": "node tests/browser-smoke.mjs",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.2.2",
+    "lucide-react": "^0.555.0",
+    "pdfjs-dist": "5.4.394",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tesseract.js": "^6.0.1",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.0",
+    "playwright": "^1.57.0",
+    "vite": "^7.2.2",
+    "vitest": "^4.0.14"
+  }
+}
